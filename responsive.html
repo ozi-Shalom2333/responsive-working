@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+   .gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 150px);
+  gap: 10px;
+  padding: 10px;
+}
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+}
+  </style>
+</head>
+<body>
+  <div class="gallery">
+    <img src="img/formdark.jpg" alt="Image 1">
+    <img src="img/formlight.jpg" alt="Image 2">
+    <img src="img/image (4).jpg" alt="Image 3">
+    <img src="img/formsubmit.jpg" alt="Image 4">
+  </div>
+</body>
+</html>
